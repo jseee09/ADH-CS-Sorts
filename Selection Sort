@@ -1,0 +1,17 @@
+def Selection_sort(Firstlist):
+    print("Unsorted List:", Firstlist)
+    Secondlist = [0] * len(Firstlist)
+    Dummyvalue = 9999
+    for Pass in range(len(Firstlist)):
+        min_position = 0
+        for position in range(1,len(Firstlist)):
+            if Firstlist[position] < Firstlist[min_position]:
+                min_position = position
+
+
+        Secondlist[Pass] = Firstlist[min_position]
+        Firstlist[min_position] = Dummyvalue
+
+    return Secondlist
+
+print("Sorted List:",Selection_sort([92,8,12,9,0,3]))
