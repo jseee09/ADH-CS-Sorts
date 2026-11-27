@@ -1,0 +1,16 @@
+def insertion_sort(array):
+    print("Unsorted List: ", array)
+    position = 0
+    for x in range(1,len(array)):
+        mover = array[x]
+        position = x
+        while position > 0 and array[position -1] > mover:
+            array[position] = array[position -1]
+            position = position -1
+
+        array[position] = mover
+
+    return array
+
+print("Sorted list", insertion_sort([9,1,12,4,6,9]))
+        
