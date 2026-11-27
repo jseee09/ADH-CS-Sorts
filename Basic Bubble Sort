@@ -1,13 +1,15 @@
-def bubble_sort(array)
-  print(array)
-   for x in range(len(array -2)):
-      for y in range(Len(array -2, x))
-          if array(y) > array(y +1)
-              Temp = array[y]
-              array[y] = array[y +1]
-              Temp = Array[y + 1]
-print(temp)
-return
+def bubble_sort(array):
+    print("Before Sort", array,)
+    for x in range(len(array) -1):
+        for y in range(len(array) -1 - x):
+            if array[y] > array[y +1]:
+                temp = array[y]
+                array[y] = array[y + 1]
+                array[y + 1] = temp
+    return array
 
+print("Sorted List:", bubble_sort([5,13,19,6,3],))
+
+#Basic BB sort not most efficient but its alright.
     
       
