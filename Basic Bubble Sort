@@ -1,0 +1,13 @@
+def bubble_sort(array)
+  print(array)
+   for x in range(len(array -2)):
+      for y in range(Len(array -2, x))
+          if array(y) > array(y +1)
+              Temp = array[y]
+              array[y] = array[y +1]
+              Temp = Array[y + 1]
+print(temp)
+return
+
+    
+      
