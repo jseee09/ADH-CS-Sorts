@@ -9,7 +9,6 @@ def bubble_sort(array):
                 array[left], array[right] = array[right], array[left]
                 last_swap = left
 
-        # The suffix after the last swap is already in order.
         end = last_swap
 
     return array
