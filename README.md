@@ -1,11 +1,11 @@
 # Advanced Higher Computing Science Sorts
 
-Python examples of bubble sort, insertion sort and selection sort. Open any of the three Python files in IDLE and select **Run Module** (F5), or run it from a terminal.
+Short Python examples for exam revision. Open a file in IDLE and press **F5** to run its example.
 
-| File | Improvement | Best case | Worst case |
-| --- | --- | --- | --- |
-| `bubble_sort.py` | Shorten each pass to the last swap and stop when the list is sorted. | O(n) | O(n²) |
-| `insertion_sort.py` | Skip items already in order and shift larger items to make space. | O(n) | O(n²) |
-| `selection_sort.py` | Scan only the unsorted suffix and swap its minimum into place. | O(n²) | O(n²) |
+| File | How it works |
+| --- | --- |
+| `bubble_sort.py` | Swap adjacent items that are out of order. Shorten the pass by one each time. |
+| `insertion_sort.py` | Take the next item, shift larger items right, and insert it in the gap. |
+| `selection_sort.py` | Find the smallest remaining item and swap it into the next position. |
 
-Each function sorts its input list in ascending order and returns that same list. Each uses O(1) extra space.
+Each function sorts the input list in ascending order and returns the same list.
