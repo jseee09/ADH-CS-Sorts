@@ -7,6 +7,4 @@ def insertion_sort(array):
         array[i] = value
     return array
 
-
-if __name__ == "__main__":
     print(insertion_sort([22, 66, 11, 32, 231, 121, 6, 0]))
